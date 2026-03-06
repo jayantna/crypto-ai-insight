@@ -30,6 +30,7 @@ An API service that provides AI-powered insights and sentiment analysis for cryp
    ```env
    HF_TOKEN=<Your_Hugging_Face_Token>
    COINGECKO_API_KEY=<Your_CoinGecko_API_Key>
+   PORT=<Server_port_number>
    ```
 
 ## Usage
